@@ -8,25 +8,25 @@ cask "vox" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "e6e8a09a0c8f0af4bd577492ff4beecc0110b8b8c19bf21a0f237da7c52b57d1"
+      sha256 "7e74cef4f5816b9c0a89ccd9b88d1168f182b5120de31a4b359197861033edb9"
       url "https://github.com/cafecito-games/vox/releases/download/v#{version}/vox_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "68925265a18f9bca9ed45469f5b876486d850e3375175d592c8021a5a89b120d"
+      sha256 "842e767838701e60ccae707da7e2d05af8ecba1e2374470b685607e8c16e8815"
       url "https://github.com/cafecito-games/vox/releases/download/v#{version}/vox_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c113e8eb1d932b1c99a6f961b694bc1b57695b3036127cfbe66e9675d00e9999"
+      sha256 "66909b75e033eeb06cfc620d6584a304f9caaa5c3e308433ee824fbbf51a9ca4"
       url "https://github.com/cafecito-games/vox/releases/download/v#{version}/vox_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6271a891c2b734865ae2950a645b48d266ed1a05dc4f3b23df1efe643ec07253"
+      sha256 "9673f4f39c12c52735a7ecfa79bf30bf52d9b9df5aa843ac0d31a3d32c316d7a"
       url "https://github.com/cafecito-games/vox/releases/download/v#{version}/vox_#{version}_Linux_x86_64.tar.gz"
     end
   end
