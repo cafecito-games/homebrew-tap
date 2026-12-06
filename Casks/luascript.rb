@@ -8,25 +8,25 @@ cask "luascript" do
     end
   end
 
-  version "0.5.1"
+  version "0.5.2"
 
   on_macos do
     on_arm do
-      sha256 "74c817d777a9b7d7aea387d36cb7b827dc04f53d15ce3225c00613d5fdcb3f0b"
+      sha256 "95f99735398b31c86834533931d8eae7ee665fe7aab23020dfeb51db7d8a3366"
       url "https://github.com/cafecito-games/luascript/releases/download/v#{version}/luascript_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8517f8ce16641b6a0c7d8173c15676d96ae9b2794181ddd7739a09b78723da98"
+      sha256 "f1f17bd9d71114054bd7bd5f26341c5124af422d18e3ffadf896a756eccf3876"
       url "https://github.com/cafecito-games/luascript/releases/download/v#{version}/luascript_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "59d4bcddc7d49fa1efc3f16b64ade51899b68f2df168213f1cd5bd8af14d9ecc"
+      sha256 "f2938c940b956a20727087c54e2659431db96e6cccef39ba1f780fea2dfbdc0e"
       url "https://github.com/cafecito-games/luascript/releases/download/v#{version}/luascript_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2baec7c1947c13b64471a66551c438f27c6bd8df50e9c1fabe501d2baac022e5"
+      sha256 "52263245288906c74b95019c4ad4da5b65b222e9bfc1fef2ef6e3368dbb5ebf7"
       url "https://github.com/cafecito-games/luascript/releases/download/v#{version}/luascript_#{version}_linux_amd64.tar.gz"
     end
   end
