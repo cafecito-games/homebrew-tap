@@ -8,25 +8,25 @@ cask "bt" do
     end
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "c3fb8e1b954a16305499d2796f29409c5e886f6e55aafafc43496df0e7b6548c"
+      sha256 "9306eff7cc78a02378bae08993d44ea57a75f9b715f9d7f01ab31331db4f747f"
       url "https://github.com/cafecito-games/bt/releases/download/v#{version}/bt_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b5ff56d114e760bfb302eb5cfce1b9144ca58bffab2d14a9ad92315893d7fde0"
+      sha256 "160024fc2a987c3a538d248d3e68b9680da72730365aaac0225a1722d6fcf0ac"
       url "https://github.com/cafecito-games/bt/releases/download/v#{version}/bt_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b0cafa5236ad3df552cf3fdf10921dbecbae9ec2128711abd62c920848823c37"
+      sha256 "fc2b6c39a69beb2d2a53b3f7ad8ec687922e598b5fff168804fe904d71f07e9f"
       url "https://github.com/cafecito-games/bt/releases/download/v#{version}/bt_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7d0b29cc66025460e76b59f1c6f92d866039cb9039c130304c85345791638767"
+      sha256 "5c767c7f9ea9825d86aaddaa43c1c61879d2de4f09483a0f22929f04aba6a9f9"
       url "https://github.com/cafecito-games/bt/releases/download/v#{version}/bt_#{version}_linux_amd64.tar.gz"
     end
   end
