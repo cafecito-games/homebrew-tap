@@ -8,25 +8,25 @@ cask "observe" do
     end
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "988a121cafe21a22f4229b0008e5b65403e836eae5c246089a694fa823203c16"
+      sha256 "8cec95ba029cddd28703427faacad3dbaca4b10e30cb4dd619ef7da4980285d2"
       url "https://github.com/cafecito-games/observe/releases/download/v#{version}/observe_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "144606bf833d5f8c6ae270531c140cfb14708143d2b9d327f382c71a20aeaf7b"
+      sha256 "91b60c85c8b56fa578139344f2b6d388b9b75ff9214232df9f2d3adcb7c55226"
       url "https://github.com/cafecito-games/observe/releases/download/v#{version}/observe_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c70881006ec34953cb7cecb20a94523cc45603297c041fe7c4cbe285320e6aad"
+      sha256 "abeff007df43efc8e754f3bcdd3b7b03fc8d4862ea22f9cca6dd0308c143b41d"
       url "https://github.com/cafecito-games/observe/releases/download/v#{version}/observe_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d90e89ba52c34348aabfff2dc8e58d441343078f3a641d06115842daf10d32d0"
+      sha256 "ef8d4df9ca1072e0e1eb6ea372f4e40d23730e4223ef2bec76d3461d6813f3e8"
       url "https://github.com/cafecito-games/observe/releases/download/v#{version}/observe_#{version}_linux_amd64.tar.gz"
     end
   end
