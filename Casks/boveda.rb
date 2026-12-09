@@ -8,25 +8,25 @@ cask "boveda" do
     end
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "66614f048f4e1053081120ba34f383c364e22b7fa674dffff04aa9dc7816ddc4"
+      sha256 "848fdd4fbb724a298be5d1cea41a6c880a36d4fdf813af0add4255a835e62478"
       url "https://github.com/cafecito-games/boveda/releases/download/v#{version}/boveda_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ef453c6956d2c397ebbe7dd862efa1689192d00d8729755d6e97855cf5d543a3"
+      sha256 "d39f59db8cce75c54e0194e8457204fabfd46ca11ef1a72aa03a4b7e730450bb"
       url "https://github.com/cafecito-games/boveda/releases/download/v#{version}/boveda_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "85d19b3eb12d0dc7381efc0570be4d58e8627a956222bb1e1aaf2668cd8300ca"
+      sha256 "bbf31bae627fba19d64419606748f869414689da8db515bf813671432cb1cc00"
       url "https://github.com/cafecito-games/boveda/releases/download/v#{version}/boveda_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8598a69c997860f429a5f792c764eac84462dae4e58d445512d10fd4f5554ffc"
+      sha256 "f4e20b93f9a58f2fcee239a0e319c90aa9f8e9ec6c1f49d78806fb81e5c8808f"
       url "https://github.com/cafecito-games/boveda/releases/download/v#{version}/boveda_#{version}_linux_amd64.tar.gz"
     end
   end
