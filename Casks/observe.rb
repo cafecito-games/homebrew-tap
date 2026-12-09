@@ -8,31 +8,31 @@ cask "observe" do
     end
   end
 
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "05cb27cb693c0f9f5723023bde6beb0ea4d8f32b58fec048760065159b680c84"
+      sha256 "bb7b15e91e53cd8970dec927184c19ab789f1c4fcb13f29b100c59de1b7bb7b8"
       url "https://github.com/cafecito-games/observe/releases/download/v#{version}/observe_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "569966a66708ceeb4f0ad2142ebb4d2ef18f958510de2b77c60b1ef10585862c"
+      sha256 "d3866c4a533cac4e4956a89c6c4bbe142f01a3569761fcfc9facceb2e737e445"
       url "https://github.com/cafecito-games/observe/releases/download/v#{version}/observe_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "11a590a712e9ae2ad52abeade89424b22905294b2f1f7bd9b7ffd93046539e83"
+      sha256 "33b235543f0e8dbc64e69cbf87c09f1e9bcb8791407c7dd401355c676f361532"
       url "https://github.com/cafecito-games/observe/releases/download/v#{version}/observe_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "184753836d3fc8b18488123a7cbb6f2bb0e595d6594a8793e7f2ce1946a25320"
+      sha256 "5397f99e16ea418e227e21e84a4aba80179d97139f43a756437a3adcc6f72780"
       url "https://github.com/cafecito-games/observe/releases/download/v#{version}/observe_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "observe"
-  desc "Minimal Sentry-compatible observability server, CLI, and TUI"
+  desc "CLI and interactive TUI for Observe"
   homepage "https://github.com/cafecito-games/observe"
 
   livecheck do
