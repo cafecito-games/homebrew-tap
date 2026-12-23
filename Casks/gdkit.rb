@@ -8,25 +8,25 @@ cask "gdkit" do
     end
   end
 
-  version "0.16.0"
+  version "0.17.0"
 
   on_macos do
     on_arm do
-      sha256 "0ea20d457882e2add44e6c007a127f1090703bbbd96ba2adb54d965e17a47425"
+      sha256 "ece2a793da97c96cc122da52db88f88989e0b9951e1be94e595a03d0a99f4310"
       url "https://github.com/cafecito-games/gdkit/releases/download/v#{version}/gdkit_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "957ae5ae29ad124e4d25df8d4aca7955d449f4b388e439ad65998b988d597821"
+      sha256 "9d631eb486c2cfc2269da92d29af403ffaf452fd27a230507279ffd23947d123"
       url "https://github.com/cafecito-games/gdkit/releases/download/v#{version}/gdkit_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "4e3d6a4efe6170cd10279d2b38b6520a7cb4b52b36d1024e0e99b8682113c107"
+      sha256 "3bc48241487b09d108791dad904ef0bc27fb3689a38e49c2f520d52bdf2c5919"
       url "https://github.com/cafecito-games/gdkit/releases/download/v#{version}/gdkit_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e751b56a94ba727bddbc8562ca91c96d719aab8aafec4eed96ce86f75a01c309"
+      sha256 "72923cbbcbad122823a4852f85c2b078c2f3cd9b09f12259278453b6562cd5fa"
       url "https://github.com/cafecito-games/gdkit/releases/download/v#{version}/gdkit_#{version}_Linux_x86_64.tar.gz"
     end
   end
