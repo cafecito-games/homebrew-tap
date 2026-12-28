@@ -8,25 +8,25 @@ cask "gpm" do
     end
   end
 
-  version "0.6.1"
+  version "0.7.0"
 
   on_macos do
     on_arm do
-      sha256 "4389adc93b69bfa6389d477a854b99bcaf80a2993521a59a667c2b31fb984ce2"
+      sha256 "8edac2dee3356af511f8a47a055c6b664f1b4e88b1a187fda31c5970b466b184"
       url "https://github.com/cafecito-games/godot-package-manager/releases/download/v#{version}/gpm_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "33f6de2151d6ed9d232d3a7995fc56b0cab62bffc0dc1c743b2032e8ec2b4a05"
+      sha256 "4a76fae58ccb378064d9c267f5cc7fec6f114b914025d76b70d6588167ecea6d"
       url "https://github.com/cafecito-games/godot-package-manager/releases/download/v#{version}/gpm_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b91ef7d859cdb60a14be9355789b52b39f5b5583b8dcd7998e6e92fb321f48af"
+      sha256 "b1ea295f2beec2065c903e74b98e9934cc016b8efacda30fc78760e48d029b73"
       url "https://github.com/cafecito-games/godot-package-manager/releases/download/v#{version}/gpm_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "215cfc86a6978bdd12165b1912f099a90a769bf8aceabb79acf4c88b07181c76"
+      sha256 "ad5449dfa7a89eba7d72d4103b82e201fa4ce2fdd4d95aec4ab25bf7a53a1268"
       url "https://github.com/cafecito-games/godot-package-manager/releases/download/v#{version}/gpm_#{version}_linux_amd64.tar.gz"
     end
   end
