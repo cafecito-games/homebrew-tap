@@ -9,25 +9,25 @@ cask "gdproto" do
     end
   end
 
-  version "0.8.2"
+  version "0.9.0"
 
   on_macos do
     on_arm do
-      sha256 "d6e2dc2f1cd9bbe57a2414c6d41d78f260aca67b0b0e0191ee718e6326e61022"
+      sha256 "8bba30fc39f290d15547a4cd3a247ab15499e0c15132c3d8e9ebb91c10e5a8db"
       url "https://github.com/cafecito-games/gdproto/releases/download/v#{version}/gdproto_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "101ed57f5bf05c2b17b0509c855b4f81b34dff9bac6ec192f13f00845dddab01"
+      sha256 "ace6b2704ffe007cb7973bd29701d0cd02abc6f8a80ccf740cea3209e71547bb"
       url "https://github.com/cafecito-games/gdproto/releases/download/v#{version}/gdproto_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a312637781b8d1fa43d1e0ad5ba02b073f955fd4fde66ed7a99c8f45eb61616c"
+      sha256 "193a1da989e3a60a3db310ea9aefb563361773f7bfbabeed9f8870f20dfd2e00"
       url "https://github.com/cafecito-games/gdproto/releases/download/v#{version}/gdproto_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3f57e08b23ce43aa344c08b4bd6ac550ca23fdf9a4bcb731ba4620492c1cb71e"
+      sha256 "831cc8211767a8ce08eb8019e3081164b6ec9c928e8c3c5ae784763c26a77002"
       url "https://github.com/cafecito-games/gdproto/releases/download/v#{version}/gdproto_#{version}_linux_amd64.tar.gz"
     end
   end
