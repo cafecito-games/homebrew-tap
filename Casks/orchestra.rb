@@ -8,25 +8,25 @@ cask "orchestra" do
     end
   end
 
-  version "0.12.0"
+  version "0.13.0"
 
   on_macos do
     on_arm do
-      sha256 "19a6e292e4705ac5be7e082a92d60ddc0eb177bd274517efc3a4ed06eff0f16a"
+      sha256 "9de02ae7d9f8430df6c7fe6ccdf2e5d51c9c66e3775c6a59a9a222c29f0460f4"
       url "https://github.com/cafecito-games/Orchestra/releases/download/v#{version}/orchestra_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e37c8d16a6329078d0c101c7e71b1a918a8cc60fa501f223bb6f25038069ab9b"
+      sha256 "a0098798721c3be4b484482358bd45d571c961aaf928fbb1427b6e03b334fa0d"
       url "https://github.com/cafecito-games/Orchestra/releases/download/v#{version}/orchestra_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "92bed914764d9bbb5703ba46df0bb1e6419af30e3e9085e1bf976deb38af876f"
+      sha256 "675a6cd05d396ae86a52fad510eeac6dde511dbc17d01b8f33fc4ee8ae2c9bb6"
       url "https://github.com/cafecito-games/Orchestra/releases/download/v#{version}/orchestra_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "cdee562a16da01147880ab0d9a792f8b27ecd95797605ef9b5bcc7352b1c8000"
+      sha256 "66b718af960d51415fe3443b0932b9435f1875b0bfd227150d40dd8e505ce38f"
       url "https://github.com/cafecito-games/Orchestra/releases/download/v#{version}/orchestra_#{version}_linux_amd64.tar.gz"
     end
   end
